@@ -1,4 +1,4 @@
-### Git philosophy
+# Git philosophy
 
 ```mermaid
 %%{init: {'theme': 'base' } }%%
