@@ -25,10 +25,6 @@ gitGraph:
     merge hotfix tag: "v1.0.1"
     checkout patch
     merge main
-    checkout release
-    merge main
-    checkout feat/dask
-    merge release
     commit
     checkout release
     merge feat/dask
